@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LARAS — The Resonance Duel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div class="top">
+    <div>
+      <h1>♪ LARAS ♪</h1>
+      <div class="sub">The Resonance Duel — win by harmony, not by the biggest card.</div>
+    </div>
+    <div class="panel" id="stageBox"></div>
+  </div>
+  <div class="ladder" id="ladder"></div>
+
+  <div class="panel">
+    <b id="oppName"></b> <span id="oppHpTxt"></span>
+    <div class="bar"><i id="oppHp"></i></div>
+    <div class="hand small" id="oppHand"></div>
+  </div>
+
+  <div class="center">
+    <div class="panel">
+      <b>How to play (30 seconds)</b><br>
+      <small>1) The Altar shows the current <b>Resonance</b> suit &amp; value.<br>
+      2) Play a card of the <b>same suit</b>, or value <b>±1</b>: it RESONATES — damage = value + Chain, and the Chain grows.<br>
+      3) Any other card is DISSONANT: half damage, Chain breaks, you take 1 backlash.<br>
+      4) Cards cost energy (green circle). Keys <b>1–5</b> play, <b>Space</b> ends turn, <b>D</b> discards the selected card to retune the Altar suit.<br>
+      5) Reduce each of the 5 Keepers to 0 life. Lose all yours and the song ends.</small>
+    </div>
+    <div class="panel" id="altar"></div>
+    <div class="panel">
+      <b>Philosophy · Arti · Makna</b><br>
+      <small><i>Laras</i> is the tuning of a gamelan: no single bronze key is the music — the music is the relation between keys. This game means: <b>difference, listened to, becomes strength</b>. A small card in tune beats a giant played deaf. Every chain you build is gotong-royong in miniature — each note carries the next.</small>
+    </div>
+  </div>
+
+  <div class="panel">
+    <b>You — Penjaga Laras</b> <span id="myHpTxt"></span> &nbsp; Energy <span id="pips"></span>
+    <div class="bar"><i id="myHp"></i></div>
+    <div class="hand" id="myHand"></div>
+    <div class="row">
+      <button id="endBtn">End Turn (Space)</button>
+      <button id="discBtn">Discard selected: retune Altar (D)</button>
+      <button id="newBtn">New Campaign</button>
+    </div>
+  </div>
+
+  <div class="panel" id="log"></div>
+  <p class="foot"><small>Original game by Genta Super B. Built with AI assistance (disclosed). No network, no assets — every sound is synthesized live with Web Audio.</small></p>
+</div>
+<div id="ov"></div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
